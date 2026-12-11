@@ -64,7 +64,7 @@ const RetroGallery: React.FC = () => {
               >
                 <div className="photo-wrapper" style={{ cursor: "pointer" }}>
                   <video className="retro-image">
-                    <source src="/imagens/video5.mp4" type="video/mp4" />
+                    <source src={`${import.meta.env.BASE_URL}imagens/video5.mp4`} type="video/mp4" />
                   </video>
                   <div className="noise-overlay"></div>
                 </div>
@@ -82,7 +82,7 @@ const RetroGallery: React.FC = () => {
               <div className="photo-wrapper" style={{ cursor: "pointer" }}>
                 <img
                   src={
-                    num === 12 ? "/imagens/natal.jpg" : `/imagens/${num}.jpg`
+                    num === 12 ? `${import.meta.env.BASE_URL}imagens/natal.jpg` : `${import.meta.env.BASE_URL}imagens/${num}.jpg`
                   }
                   alt={`Lembrança ${num}`}
                   className="retro-image"
@@ -106,14 +106,14 @@ const RetroGallery: React.FC = () => {
             <div className="modal-media">
               {selectedItem === 5 ? (
                 <video controls autoPlay className="modal-video">
-                  <source src="/imagens/video5.mp4" type="video/mp4" />
+                  <source src={`${import.meta.env.BASE_URL}imagens/video5.mp4`} type="video/mp4" />
                 </video>
               ) : (
                 <img
                   src={
                     selectedItem === 12
-                      ? "/imagens/natal.jpg"
-                      : `/imagens/${selectedItem}.jpg`
+                      ? `${import.meta.env.BASE_URL}imagens/natal.jpg`
+                      : `${import.meta.env.BASE_URL}imagens/${selectedItem}.jpg`
                   }
                   alt={`Momento ${selectedItem} ampliado`}
                   className="modal-image"
